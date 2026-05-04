@@ -1,0 +1,19 @@
+[project]
+name = "mnist-demo"
+version = "0.1.0"
+description = "Tiny MNIST classifier for end-to-end MCP/Prefect smoke tests."
+requires-python = ">=3.10"
+dependencies = [
+  "torch>=2.2",
+  "torchvision>=0.17",
+]
+
+[project.scripts]
+mnist-train = "train:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+py-modules = ["train"]
